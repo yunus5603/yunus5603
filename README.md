@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Yunus%20Shaikh&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=GenAI%20%2F%20LLM%20Engineer&descSize=18&descAlignY=56&animation=fadeIn" alt="Yunus Shaikh, GenAI / LLM Engineer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=190&section=header&text=Yunus%20Shaikh&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=GenAI%20%2F%20LLM%20Engineer&descSize=18&descAlignY=56&animation=fadeIn" alt="Yunus Shaikh, AI / Agentic AI Engineer" width="100%" />
 </p>
 
 <p align="center">
@@ -16,7 +16,7 @@
 
 ## Hi, I'm Yunus 👋
 
-GenAI / LLM engineer at Deloitte, Pune. I build production LLM systems (agents, agentic RAG and multimodal generation) served from FastAPI backends on the cloud.
+AI / Agentic AI engineer at Deloitte, Pune. I build production LLM systems (agents, agentic RAG and multimodal generation) served from FastAPI backends on the cloud.
 
 **Highlights from work**
 - **Plan Buddy** · agentic RAG chatbot on Databricks. Breaks down and refines user queries, then routes them to a RAG pipeline over SharePoint documents, a Genie agent over past ServiceNow tickets, or both, citing its sources in every answer.
